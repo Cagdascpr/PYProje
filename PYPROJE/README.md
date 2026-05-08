@@ -1,6 +1,6 @@
 # İnsan Kaynakları Yönetim Sistemi
 
-Bu proje, bir şirketin insan kaynakları işlemlerini yönetmek için geliştirilmiş kapsamlı bir Python uygulamasıdır.
+Bu proje, bir şirketin insan kaynakları işlemlerini  için ve  yapay zeka ile yapılmış bir Python uygulamasıdır.
 
 ## Özellikler
 
@@ -36,3 +36,5 @@ Bu proje, bir şirketin insan kaynakları işlemlerini yönetmek için geliştir
 - Grafik destekli raporlar
 - Dosya işlemleri
 - Güvenli şifre hashleme
+
+
